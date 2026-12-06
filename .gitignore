@@ -1,0 +1,14 @@
+# Python / Blender caches
+__pycache__/
+*.py[cod]
+*.blend1
+*.blend2
+
+# Licensed SMPL-X / SMPL+H body model data (SMPL-X Model License, see LICENSE.md).
+# Obtain from https://smpl-x.is.tue.mpg.de or https://mano.is.tue.mpg.de and extract into data/.
+data/
+
+# Local tooling
+.DS_Store
+.vscode/
+.idea/
